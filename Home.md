@@ -7,9 +7,9 @@
 * ✔ Download 
 * ✔ Set chapter status 
 * ✔ Set manga status
-* ✔ Find random manga
+* ❌ Find random manga
 * ✔ Set reading language
-* ✔ Comment & open comment thread for manga and chapter
+* ❔ Comment & open comment thread for manga and chapter (Feature down in the site)
 * ✔ Quick search
 * ❌ Search (with tags)
 * ❌ Show followed manga updates (toggleable read chapters)
@@ -20,12 +20,12 @@
 * ❔ Login (Manually inputting login session cookie)
 * ✔ Download
 * ✔ (Un)Favourite manga
-* ✔ Commenting on manga
-* ✔ Find random manga
+* ❌ Commenting on manga
+* ❌ Find random manga
 * ❌ Search (with tags)
 
 [How-to](https://github.com/Benjababe/NotCafeDownloader/wiki/nhentai-(dl_nh.py))
 
-### cafe
-* ✔ Download
-* ❌ Search (with tags)
+~~### cafe (Dead)~~
+* ~~✔ Download~~
+* ~~❌ Search (with tags)~~
