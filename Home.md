@@ -20,8 +20,8 @@
 * ❔ Login (Manually inputting login session cookie)
 * ✔ Download
 * ✔ (Un)Favourite manga
-* ❌ Commenting on manga
-* ❌ Find random manga
+* ✔ Commenting on manga
+* ✔ Find random manga
 * ❌ Search (with tags)
 
 [How-to](https://github.com/Benjababe/NotCafeDownloader/wiki/nhentai)
