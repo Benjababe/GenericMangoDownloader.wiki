@@ -1,7 +1,7 @@
 # This is totally not for porn
 
 ## Features
-### MangaDex
+### [MangaDex](https://github.com/Benjababe/NotCafeDownloader/wiki/MangaDex)
 * ✔ Login 
 * ✔ Set data savings
 * ✔ Download 
@@ -14,17 +14,13 @@
 * ❌ Search (with tags)
 * ❌ Show followed manga updates (toggleable read chapters)
 
-[How-to](https://github.com/Benjababe/NotCafeDownloader/wiki/MangaDex)
-
-### nh
+### [nhentai](https://github.com/Benjababe/NotCafeDownloader/wiki/nhentai)
 * ❔ Login (Manually inputting login session cookie)
 * ✔ Download
 * ✔ (Un)Favourite manga
 * ✔ Commenting on manga
 * ✔ Find random manga
 * ❌ Search (with tags)
-
-[How-to](https://github.com/Benjababe/NotCafeDownloader/wiki/nhentai)
 
 ~~### cafe (Dead)~~
 * ~~✔ Download~~
