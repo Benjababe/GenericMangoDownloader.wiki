@@ -30,22 +30,28 @@ Uses your current web browser as a middle man. You first require to be logged in
 
 ![Where the yellow arrow is pointing at](https://i.imgur.com/WMSWaIe.png)
 
-`python dl_nh.py (-LS | --login-session) sessionid`
+`python main.py --nhentai (-LS | --login-session) sessionid`
 
-eg. python dl_nh.py --login-session ioa938IUH098Hiuhsa9a09
+eg. python main.py --nhentai "--login-session ioa938IUH098Hiuhsa9a09"
 
 ## Favourite/Unfavourite
 
 Toggles your favourite status on a hentei by the given ID.
 
-`python dl_nh.py (-F | --favorite) mango_id`
+`python dl_nh.py (-F | --favorite | --favourite) mango_id`
 
-eg. `python dl_nh.py --favorite 12345`
+eg. `python main.py --nhentai "--favorite 12345"`
 
 ## Commenting on Manga
 
-Submits your comment according to the mango ID provided. Comment must be at least 10 characters and encapsulated with "" if there are spaces.
+Submits your comment according to the mango ID provided. Comment must between 10 and 1000 characters long.
 
-`python dl_nh.py (-CM | --comment) mango_id`
+`python main.py --nhentai (-CM | --comment) mango_id`
 
-eg. `python dl_nh.py --comment 12345 "haha comment here lol"`
+eg. `python main.py --nhentai --comment 12345`
+
+## Removing previous comment
+
+Deletes last comment made with NotCafeDownloader.
+
+`python main.py --nhentai --undo-comment`
