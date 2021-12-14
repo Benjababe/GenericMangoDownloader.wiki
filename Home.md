@@ -11,7 +11,7 @@
 * ✔ Set reading language
 * ❔ Comment & open comment thread for manga and chapter (Feature down in the site)
 * ✔ Quick search
-* ❌ Search (with tags)
+* ✔ Search (with tags)
 * ❌ Show followed manga updates (toggleable read chapters)
 
 ### [nhentai](https://github.com/Benjababe/NotCafeDownloader/wiki/nhentai)
