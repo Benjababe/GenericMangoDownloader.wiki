@@ -4,15 +4,15 @@
 
 Downloads hentei based on the url provided.
 
-`python dl_nh.py (-DL | --download) url`
+`python main.py --nhentai (-U | --url) url`
 
-eg `python dl_nh.py --download https://nhentai.net/g/12345/`
+eg `python main.py --nhentai --urlhttps://nhentai.net/g/12345/`
 
 ## Random
 
 Finds a random hentei and downloads it.
 
-`python dl_nh.py (-RD | --random)`
+`python main.py --nhentai (-RD | --random)`
 
 
 ## ~~Login (Killed by reCAPTCHA)~~
@@ -38,7 +38,7 @@ eg. python main.py --nhentai "--login-session ioa938IUH098Hiuhsa9a09"
 
 Toggles your favourite status on a hentei by the given ID.
 
-`python dl_nh.py (-F | --favorite | --favourite) mango_id`
+`python main.py --nhentai "(-F | --favorite | --favourite) mango_id"`
 
 eg. `python main.py --nhentai "--favorite 12345"`
 
