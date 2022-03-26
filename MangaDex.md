@@ -18,7 +18,7 @@ Toggles whether you want to download the compressed images or not from the serve
 
 Makes a generic quick search for your query. Requires login.
 
-`python dl_dex.py (-S | --search) query`
+`python main.py --mangadex (-S | --search) query`
 
 eg. `python main.py --mangadex --search umineko`
 
@@ -34,7 +34,7 @@ Returns a random manga
 
 ^ and follow the prompts. Requires login.
 
-`python dl_dex.py "(-LANG | --langauge) language"`
+`python main.py --mangadex "(-LANG | --langauge) language"`
 
 eg. `python main.py --mangadex "--language en"`
 
@@ -70,6 +70,6 @@ To mark a followed manga's chapter read status. Requires login.
 
 `python main.py --mangadex "(-MR | -MU | --mark-read | --mark-unread) chapter_id"`
 
-eg. `python dl_dex.py --mark-read 1bc3eae8-27b9-4f73-b559-828c987fb98b`
+eg. `python main.py --mangadex --mark-read 1bc3eae8-27b9-4f73-b559-828c987fb98b`
 
 To mark "Umineko no Naku Koro ni Tsubasa" Chapter 1 as read.
