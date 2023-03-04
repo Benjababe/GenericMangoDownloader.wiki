@@ -16,7 +16,7 @@ Toggles whether you want to download the compressed images or not from the serve
 
 ## Quick Search
 
-Makes a generic quick search for your query. Requires login.
+Makes a generic quick search for your query. 
 
 `python main.py --mangadex (-S | --search) query`
 
